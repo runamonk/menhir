@@ -2,6 +2,7 @@ import Toybox.Activity;
 import Toybox.ActivityMonitor;
 import Toybox.Graphics;
 import Toybox.Lang;
+import Toybox.Math;
 import Toybox.System;
 import Toybox.Time;
 import Toybox.Time.Gregorian;
@@ -210,7 +211,8 @@ class MenhirView extends WatchUi.WatchFace {
             // Days of battery left, as the watch estimates it (API 3.3+)
             var st = System.getSystemStats();
             if (!(st has :batteryInDays) || st.batteryInDays == null) { return "--"; }
-            return st.batteryInDays.format("%d") + "d";
+            // Float; round it like the battery widget does instead of truncating
+            return Math.round(st.batteryInDays).format("%d") + "d";
         }
         return v == null ? "--" : v.format("%d");
     }
