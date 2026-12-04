@@ -12,7 +12,7 @@ A Garmin Connect IQ watch face (Monkey C) for the user's **fēnix 8 Pro 51mm** (
 - The user wanted it **simple**, so the accent palettes and font options were left out. The first version had fixed fields. The 5 configurable slots, per-slot colors and the on-watch settings menu were added afterwards.
 
 ## What it draws (source/MenhirView.mc)
-- Top field at 24% of the height (default: dim date, "THU 26").
+- Top field at 17% of the height (mirrors the bottom field) (default: dim date, "THU 26").
 - Big ivory HH:MM on one line at 44% (FONT_NUMBER_THAI_HOT, falling back to NUMBER_HOT if it's too wide).
 - A coral rule at 63%, as wide as the time text, then three values with no labels. Left is left-aligned to the rule's start, right is right-aligned to the rule's end, and middle is centered in the gap between them, so a wide left value like "100%" can't run into it. If the three don't fit the rule with an 8%-of-width gap, the whole row drops from FONT_SMALL to TINY to XTINY, icons included (defaults: ivory battery %, heart rate, weather).
 - Bottom field at 83% (default: steps), with a step-goal bar (dim track, coral fill) that shows only when that slot is set to Steps. The "Step bar" setting picks Curved (default: a 6px arc hugging the edge, centered on 6 o'clock from 7 to 5 o'clock (240° to 300°)) or Straight (a short line at 89%).

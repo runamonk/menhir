@@ -49,7 +49,7 @@ class MenhirView extends WatchUi.WatchFace {
         }
 
         // Top field above the time
-        drawField(dc, w / 2, h * 24 / 100, 0, date, Graphics.TEXT_JUSTIFY_CENTER, Graphics.FONT_SMALL);
+        drawField(dc, w / 2, h * 17 / 100, 0, date, Graphics.TEXT_JUSTIFY_CENTER, Graphics.FONT_SMALL);
 
         // Time on one line; drop a font size if THAI_HOT is too wide
         var time = hh + ":" + mm;
