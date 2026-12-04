@@ -23,6 +23,7 @@ A Garmin Connect IQ watch face (Monkey C) for the user's **fēnix 8 Pro 51mm** (
 ## Status / next steps
 - Compiles cleanly (2026-11-26) with SDK 9.3.0 and the Monkey C VS Code extension 1.1.3.
 - Product ID is `fenix8pro47mm`. Garmin has no separate 51mm profile; that one covers 47mm, 51mm and MicroLED (454x454).
+- manifest.xml also lists the other round AMOLED watches (390-466 px) from the installed SDK device profiles (added 2026-12-04, compile-tested only, not looked at in the simulator). Left out on purpose: the solar MIP watches (Enduro 3/4, fenix 8 Solar, fenix 9 Pro Solar; 64-color screens, not checked yet), Instinct Crossover AMOLED (physical hands cover the time), semi-octagon Instincts and Edge units.
 - Developer key: %USERPROFILE%\.garmin\developer_key.der (.pem alongside).
 - Build: monkeyc -f monkey.jungle -d fenix8pro47mm -o bin\Menhir.prg -y <key> -w
 - Store package: monkeyc -e -f monkey.jungle -o bin\Menhir.iq -y <key> -w (builds for every product in manifest.xml).

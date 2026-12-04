@@ -2,8 +2,31 @@
 <iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
     <iq:application id="e7226757ecc148c381ab7769599f851d" type="watchface" name="@Strings.AppName" entry="MenhirApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
         <iq:products>
-            <!-- fenix8pro47mm covers the 47mm and 51mm fenix 8 Pro -->
+            <!-- Round AMOLED only. fenix8pro47mm covers the 47mm and 51mm fenix 8 Pro -->
+            <iq:product id="approachs7243mm"/>
+            <iq:product id="approachs7247mm"/>
+            <iq:product id="d2mach2pro"/>
+            <iq:product id="fenix843mm"/>
+            <iq:product id="fenix847mm"/>
             <iq:product id="fenix8pro47mm"/>
+            <iq:product id="fenix943mm"/>
+            <iq:product id="fenix947mm"/>
+            <iq:product id="fenix9pro43mm"/>
+            <iq:product id="fenix9pro47mm"/>
+            <iq:product id="fenix9pro51mm"/>
+            <iq:product id="fenixe"/>
+            <iq:product id="fr170"/>
+            <iq:product id="fr170m"/>
+            <iq:product id="fr57042mm"/>
+            <iq:product id="fr57047mm"/>
+            <iq:product id="fr70"/>
+            <iq:product id="fr970"/>
+            <iq:product id="instinct3amoled45mm"/>
+            <iq:product id="instinct3amoled50mm"/>
+            <iq:product id="marq3"/>
+            <iq:product id="venu441mm"/>
+            <iq:product id="venu445mm"/>
+            <iq:product id="vivoactive6"/>
         </iq:products>
         <iq:permissions/>
         <iq:languages>

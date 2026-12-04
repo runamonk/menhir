@@ -5,7 +5,7 @@
 <h1 align="center">Menhir</h1>
 
 <p align="center">
-  A plain, big-numeral Garmin Connect IQ watch face for the fēnix 8 Pro.
+  A plain, big-numeral Garmin Connect IQ watch face for the fēnix 8 Pro and other round AMOLED Garmins.
 </p>
 
 <p align="center">
